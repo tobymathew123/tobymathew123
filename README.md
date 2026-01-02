@@ -41,8 +41,8 @@ Building a community-driven platform connecting students and professionals throu
 
 | Category | Technologies |
 |--------|--------------|
-| **💻 Languages** | 🐍 Python • 🟨 JavaScript • 🔷 TypeScript • 🗄️ SQL |
-| **⚙️ Backend & Infra** | 🚀 FastAPI • 🌐 Node.js • 🐳 Docker • 🐘 PostgreSQL • 🔴 Redis • 🔌 WebSockets |
+| **💻 Languages** | 🐍 Python • 🟨 JavaScript • 🗄️ SQL |
+| **⚙️ Backend & Infra** | 🚀 FastAPI • 🌐 Node.js • 🐳 Docker • 🐘 PostgreSQL • 🔌 WebSockets |
 | **🧠 AI / ML** | 🔥 PyTorch • 📐 TensorFlow • 🧩 LangChain • 🤖 OpenAI API • 🤗 Hugging Face • 📊 scikit-learn |
 | **🧰 Frameworks & Tools** | ⚛️ React • ⏭️ Next.js • 🌱 Git • 🐧 Linux • 🔁 REST APIs • 📡 WebRTC |
 
@@ -68,7 +68,7 @@ Medical imaging system for **early detection of Polycystic Ovary Syndrome (PCOS)
 ### 📡 AI Telemetry & Anomaly Detection (HEX20)
 Telemetry ingestion and anomaly detection system for **monitoring infrastructure health**. Uses statistical techniques and ML models to detect abnormal behavior and trigger alerts in real time.  
 **Highlights:** real-time monitoring, anomaly detection, alerting  
-**Tech:** 🐍 Python • 🚀 FastAPI • 🔴 Redis • 🐘 PostgreSQL • 📊 scikit-learn
+**Tech:** 🐍 Python • 📊 scikit-learn • 🤖 OpenAI
 
 ---
 
@@ -93,7 +93,7 @@ Time-series analysis system for detecting **unusual stock volume spikes** in Tes
 
 - 🌍 Actively learning by **building and contributing to open-source projects**
 - 🛠️ Open to collaborations on **AI systems, backend infrastructure, and developer tools**
-- 🚀 Interested in projects that ship, scale, and solve real problems  
+- 🚀 Interested in projects that solve real problems  
 
 ---
 
