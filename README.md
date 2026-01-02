@@ -9,10 +9,10 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://tobymmathew.me)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tobymmathew@gmail.com)
 
-![Python](https://img.shields.io/badge/Python-Programming-3776AB?style=flat-square&logo=python&logoColor=white)
-![AI](https://img.shields.io/badge/AI-Systems-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Backend](https://img.shields.io/badge/Backend-Engineering-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Open Source](https://img.shields.io/badge/Open-Source-Contributor-181717?style=flat-square&logo=github&logoColor=white)
+![Python](https://img.shields.io/badge/🐍%20Python-Programming-3776AB?style=flat-square&logo=python&logoColor=white)
+![AI Systems](https://img.shields.io/badge/🧠%20AI-Systems-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Backend](https://img.shields.io/badge/⚙️%20Backend-Engineering-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Open Source](https://img.shields.io/badge/🌍%20Open-Source-181717?style=flat-square&logo=github&logoColor=white)
 
 </div>
 
@@ -37,14 +37,15 @@ Building a community-driven platform connecting students and professionals throu
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 | Category | Technologies |
 |--------|--------------|
-| **Languages** | Python • JavaScript • SQL |
-| **Backend & Infrastructure** | FastAPI • Node.js • PostgreSQL • WebSockets |
-| **AI / ML** | PyTorch • TensorFlow • LangChain • OpenAI API • Hugging Face • scikit-learn |
-| **Frameworks & Tools** | React • Next.js • Git • Linux • REST APIs • WebRTC |
+| **💻 Languages** | 🐍 Python • 🟨 JavaScript • 🔷 TypeScript • 🗄️ SQL |
+| **⚙️ Backend & Infra** | 🚀 FastAPI • 🌐 Node.js • 🐳 Docker • 🐘 PostgreSQL • 🔴 Redis • 🔌 WebSockets |
+| **🧠 AI / ML** | 🔥 PyTorch • 📐 TensorFlow • 🧩 LangChain • 🤖 OpenAI API • 🤗 Hugging Face • 📊 scikit-learn |
+| **🧰 Frameworks & Tools** | ⚛️ React • ⏭️ Next.js • 🌱 Git • 🐧 Linux • 🔁 REST APIs • 📡 WebRTC |
+
 
 ---
 
