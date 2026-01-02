@@ -49,23 +49,34 @@ Building a community-driven platform connecting students and professionals throu
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
-### **Voice AI Agents Platform**
-Real-time conversational AI platform with low-latency audio streaming. Built using LiveKit for WebRTC, Pipecat for agent orchestration, and FastAPI for backend services. Designed for scalable, production-ready deployment.  
-`Python` `FastAPI` `LiveKit` `Pipecat` `Docker` `OpenAI`
+### 🎙️ Voice AI Agents Platform
+Real-time conversational AI platform with **low-latency audio streaming** and scalable agent orchestration. Built using WebRTC for real-time communication and designed for production-grade deployment.  
+**Highlights:** live audio streaming, LLM-powered agents, scalable backend  
+**Tech:** 🐍 Python • 🚀 FastAPI • 📡 LiveKit • 🧠 Pipecat • 🐳 Docker • 🤖 OpenAI
 
-### **PCOS Detection using AI**
-Medical imaging system for early detection of Polycystic Ovary Syndrome using ultrasound data. Trained CNN-based models to support diagnostic decision-making in healthcare workflows.  
-`Python` `TensorFlow` `OpenCV` `scikit-learn`
+---
 
-### **AI Telemetry & Anomaly Detection (HEX20)**
-Telemetry ingestion and anomaly detection system for monitoring infrastructure health. Uses statistical techniques and ML models to detect abnormal behavior and trigger alerts in real time.  
-`Python` `FastAPI` `Redis` `PostgreSQL` `scikit-learn`
+### 🏥 PCOS Detection using AI
+Medical imaging system for **early detection of Polycystic Ovary Syndrome (PCOS)** using ultrasound data. Trained CNN-based models to assist clinicians in diagnostic decision-making.  
+**Highlights:** medical ML, image processing, clinical data  
+**Tech:** 🐍 Python • 🔥 TensorFlow • 🖼️ OpenCV • 📊 scikit-learn
 
-### **Tesla Volume Spike Detection System**
-Time-series analysis system for detecting unusual stock volume patterns in Tesla trading data. Generates signals based on historical behavior and anomaly detection logic.  
-`Python` `pandas` `NumPy` `yfinance`
+---
+
+### 📡 AI Telemetry & Anomaly Detection (HEX20)
+Telemetry ingestion and anomaly detection system for **monitoring infrastructure health**. Uses statistical techniques and ML models to detect abnormal behavior and trigger alerts in real time.  
+**Highlights:** real-time monitoring, anomaly detection, alerting  
+**Tech:** 🐍 Python • 🚀 FastAPI • 🔴 Redis • 🐘 PostgreSQL • 📊 scikit-learn
+
+---
+
+### 📈 Tesla Volume Spike Detection System
+Time-series analysis system for detecting **unusual stock volume spikes** in Tesla trading data. Generates signals based on historical volume patterns and anomaly detection logic.  
+**Highlights:** time-series analysis, financial data, anomaly detection  
+**Tech:** 🐍 Python • 🐼 pandas • 🔢 NumPy 
+
 
 ---
 
