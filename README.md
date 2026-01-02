@@ -69,24 +69,25 @@ Time-series analysis system for detecting unusual stock volume patterns in Tesla
 
 ---
 
-## Current Interests
+## 🎯 Current Interests
 
-- AI agents and autonomous systems  
-- Production ML infrastructure and MLOps  
-- Telemetry, observability, and monitoring systems  
-- Applied AI for healthcare and diagnostics  
+- 🤖 **AI Agents & Autonomous Systems** — building systems that can reason, act, and adapt  
+- ⚙️ **Production ML Infrastructure & MLOps** — taking models from notebook → production  
+- 📡 **Telemetry, Observability & Monitoring** — making systems measurable and debuggable  
+- 🏥 **Applied AI for Healthcare & Diagnostics** — ML for real-world medical impact  
 
 ---
 
-## Open Source & Collaboration
+## 🤝 Open Source & Collaboration
 
-I actively learn by building and contributing to open-source projects.  
-Open to collaborations on AI systems, backend infrastructure, and tools with real-world impact.
+- 🌍 Actively learning by **building and contributing to open-source projects**
+- 🛠️ Open to collaborations on **AI systems, backend infrastructure, and developer tools**
+- 🚀 Interested in projects that ship, scale, and solve real problems  
 
 ---
 
 <div align="center">
 
-**Building systems that matter — one commit at a time.**
+✨ **Building systems that matter — one commit at a time.** ✨
 
 </div>
