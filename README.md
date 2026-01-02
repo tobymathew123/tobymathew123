@@ -29,9 +29,6 @@
 
 ## Experience & Leadership
 
-**Computer Science Student**  
-Focused on building strong foundations in software engineering, AI systems, and applied machine learning through hands-on projects.
-
 **Co-Founder — Apna Meetup**  
 Building a community-driven platform connecting students and professionals through tech-focused events and initiatives. Contributing to platform architecture, event operations, and community growth.
 
@@ -56,21 +53,21 @@ Real-time conversational AI platform with **low-latency audio streaming** and sc
 **Highlights:** live audio streaming, LLM-powered agents, scalable backend  
 **Tech:** 🐍 Python • 🚀 FastAPI • 📡 LiveKit • 🧠 Pipecat • 🐳 Docker • 🤖 OpenAI
 
----
+
 
 ### 🏥 PCOS Detection using AI
 Medical imaging system for **early detection of Polycystic Ovary Syndrome (PCOS)** using ultrasound data. Trained CNN-based models to assist clinicians in diagnostic decision-making.  
 **Highlights:** medical ML, image processing, clinical data  
 **Tech:** 🐍 Python • 🔥 TensorFlow • 🖼️ OpenCV • 📊 scikit-learn
 
----
+
 
 ### 📡 AI Telemetry & Anomaly Detection (HEX20)
 Telemetry ingestion and anomaly detection system for **monitoring infrastructure health**. Uses statistical techniques and ML models to detect abnormal behavior and trigger alerts in real time.  
 **Highlights:** real-time monitoring, anomaly detection, alerting  
 **Tech:** 🐍 Python • 📊 scikit-learn • 🤖 OpenAI
 
----
+
 
 ### 📈 Tesla Volume Spike Detection System
 Time-series analysis system for detecting **unusual stock volume spikes** in Tesla trading data. Generates signals based on historical volume patterns and anomaly detection logic.  
